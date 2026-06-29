@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Navbar</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+      body {
+        margin: 0;
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      }
+      .topnav {
+        overflow: hidden;
+        background-color: #000000;
+      }
+      .topnav a {
+        float: left;
+        color: #1acaff;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+      }
+      .topnav a:hover {
+        background-color: #ddd;
+        color: black;
+      }
+      .topnav a.active {
+        background-color: #f58e4d;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topnav">
+      <a class="active" href="#home">Home</a>
+      <a href="about us.html">About_Us</a>
+      <a href="#">Gallery</a>
+      <a href="#">Services</a>
+      <a href="#">Contact_Us</a>
+
+    </div>
+    <div>
+      <h1>my school</h1>
+      <p>The name of my shool is runwell community primary school and since were in a hot weather we normally get sprayed by water and every class has a day were they can play football.</p>
+
+    </div>
+    <section>
+      <img class="mySlides" src="my teacher.webp" style="height:300px">
+      <img class="mySlides" src="runwell.webp" style="height:300px">
+      <img class="mySlides" src="my good boy.webp" style="height:300px">
+    </section>
+
+     <script>
+      // Automatic Slideshow - change image every 2 seconds
+      var myIndex = 0;
+      carousel();
+
+      function carousel() {
+        var i;
+        var x = document.getElementsByClassName("mySlides");
+        for (i = 0; i < x.length; i++) {
+          x[i].style.display = "none";
+        }
+        myIndex++;
+        if (myIndex > x.length) {myIndex = 1}
+        x[myIndex-1].style.display = "block";
+        setTimeout(carousel, 3000);
+      }
+    </script>
+  </body>
+</html>

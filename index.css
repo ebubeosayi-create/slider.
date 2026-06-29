@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(97, 238, 238);
+    margin: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.topnav{
+    overflow: hidden;
+    background-color: black;
+    height: 30px;
+}
+.topnav a{
+    float: center;
+    color: crimson;
+    text-align: center;
+    padding-right: 14px;
+    padding-left:8px;
+    text-decoration:none;
+    font-size: 14px;
+}
+.topnav a:hover{
+    background-color:floralwhite;
+    color: black;
+}
+.topnav a.active{
+    background-color: lightcoral;
+    color: aquamarine;
+}
